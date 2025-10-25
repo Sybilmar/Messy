@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoCraft Pro - Custom Photo Services</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100%;
+        }
+        
+        html {
+            height: 100%;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            color: white;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        
+        .services-grid {
+            display: grid;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .service-card:nth-child(even) {
+            grid-template-columns: 1fr 1fr;
+        }
+        
+        .service-card:nth-child(even) .service-image {
+            order: 2;
+        }
+        
+        .service-image {
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+            font-size: 4rem;
+            color: white;
+        }
+        
+        .service-content {
+            padding: 40px;
+        }
+        
+        .service-title {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .service-description {
+            color: #666;
+            line-height: 1.6;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        
+        .price-tag {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-weight: 600;
+            display: inline-block;
+            font-size: 1.1rem;
+        }
+        
+        .whatsapp-section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .whatsapp-title {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .whatsapp-subtitle {
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+        
+        .whatsapp-button {
+            background: #25D366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-button:hover {
+            background: #128C7E;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .service-card {
+                grid-template-columns: 1fr;
+            }
+            
+            .service-card:nth-child(even) .service-image {
+                order: 0;
+            }
+            
+            .service-image {
+                height: 200px;
+            }
+            
+            .service-content {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Messy🎨</h1>
+            <p class="subtitle">🔥Transform your memories into stunning visual🔥 </p>
+        </header>
+        
+        <section class="services-grid">
+            <article class="service-card">
+                <img src="img/WhatsApp Image 2025-10-19 at 11.36.48_ea5fcdea.jpg" alt="First design">
+                    
+                </div>
+                <div class="service-content">
+                    <h2 class="service-title">Full Body Design</h2>
+                    <p class="service-description">
+                        Couple + 10K (No background)
+                    </p>
+                    <span class="price-tag">Starting at 30k</span>
+                </div>
+            </article>
+            
+            <article class="service-card">
+                 <img src="img/WhatsApp Image 2025-10-23 at 19.37.53_a7683cea.jpg" alt="Second design">
+                    
+                </div>
+                <div class="service-content">
+                    <h2 class="service-title">Bust Up Design</h2>
+                    <p class="service-description">
+                      
+
+                   
+                      <span class="price-tag">Starting at 15K</span>
+                </div>
+            </article>
+            
+            <article class="service-card">
+                                 <img src="img/WhatsApp Image 2025-10-25 at 08.58.37_a4535c23.jpg" alt="Second design">
+                    
+                    
+                </div>
+                <div class="service-content">
+                    <h2 class="service-title">Head Design</h2>
+                    <p class="service-description">
+                       
+                    <span class="price-tag">Starting at 10K</span>
+                </div>
+            </article>
+        </section>
+        
+        <section class="whatsapp-section">
+            <h2 class="whatsapp-title">Make your Imagination Happen</h2>
+            <p class="whatsapp-subtitle">Accept all kecuali:
+- orang tua
+- monster 
+- Mecha
+- problematik 
+- ⁠NSFW
+- ⁠Gore
+</p>
+           <a href="https://wa.me/6285161846678?text=Hi! Hai kak! saya mau memesan (full body/bust up/head only) [kirim gambar oc kamu]" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="whatsapp-button">
+                📱 Chat on WhatsApp
+          </a>
+        </button>
+         <a href="https://wa.me/6285161846678" target="_blank" 
+           class="bg-transparent border-2 border-white text-white font-bold py-4 px-8 rounded-full hover:bg-white hover:text-travellora-blue transition-colors duration-300">
+           Hubungi Kami
+</a>
+            <p style="margin-top: 15px; color: #888; font-size: 0.9rem;">
+                Click the button above or message us 
+                
+            </p>
+        </section>
+    </main>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9925499426dffd85',t:'MTc2MTA5NzIzNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
